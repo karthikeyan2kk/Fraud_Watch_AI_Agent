@@ -1,0 +1,33 @@
+# --- Environment / secrets ---
+.env
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Frontend (ui/) ---
+ui/node_modules/
+ui/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Logs ---
+*.log
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
